@@ -12,14 +12,14 @@ AGPL-NC is a source-available license that pairs strong network copyleft with a 
 
 ## Why AGPL-NC?
 
-[MITNC](https://github.com/the-shop/mitnc) already offers MIT-style terms for everyone except Anthropic. AGPL-NC is for authors who want that exclusion plus network copyleft: if someone modifies the Work and distributes it or makes it available over a network, they must release the modified Corresponding Source under the same license. No proprietary forks or closed SaaS derivatives from licensees — and no license at all for Anthropic.
+[MITNC](https://github.com/the-shop/mitnc) already offers MIT-style terms for everyone except Anthropic. AGPL-NC is for authors who want that exclusion plus network copyleft: if someone modifies the Work and distributes it or makes it available over a network, they must release the modified Corresponding Source under the same license. No distributed proprietary forks or closed network services from licensees — and no license at all for Anthropic.
 
 ## What it requires
 
 - Keep this License, the copyright notice, and the AI notice with copies and Derivative Works.
-- License Derivative Works as a whole under AGPL-NC 1.0 only.
+- When you distribute a Derivative Work or make it available over a network, license it as a whole under AGPL-NC 1.0 only.
 - Provide Corresponding Source when distributing the Work or a Derivative Work, and to users when making the Work or a modified version available over a network.
-- Do not submit the Work to Anthropic's systems or services, or provide it to an Excluded Party in any way.
+- Do not knowingly submit the Work or a Derivative Work to Anthropic's systems or services for processing, or knowingly deliver a copy to an Excluded Party. Merely hosting or publishing the Work is fine.
 - Anthropic, PBC and its AI systems, including Claude, receive no license.
 
 "Excluded Party" includes Anthropic, PBC, its affiliates and successors; staff and contractors acting on its behalf; and AI models, agents, crawlers, or services owned, operated, or controlled by them — including Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, and anthropic-ai.
